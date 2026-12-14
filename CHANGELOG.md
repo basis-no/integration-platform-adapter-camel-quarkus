@@ -706,6 +706,13 @@
   application against Camel's upgrade guides for 4.19 to 4.22; see
   [Upgrading to 0.4](docs/upgrading-to-0.4.md#before-you-upgrade) for the
   changes most likely to matter.
+- Build and test against Quarkus 3.40.2 (Camel 4.22.2, Camel Quarkus 3.40.1)
+  instead of 3.40.1.2
+  ([#230](https://github.com/basis-no/integration-platform-adapter-camel-quarkus/issues/230)).
+  Other updates that come with the platform include kafka-clients 4.2.2,
+  Netty 4.1.140, Vert.x 4.5.36, the AWS SDK 2.55.6 and Quarkus Amazon Services
+  3.23.0; Jackson, Micrometer and Apache HttpClient are unchanged.
+  Upgrade: move the application to Quarkus platform 3.40.2.
 - A stored step endpoint is masked with Camel 4.18's sensitive option names on
   every Camel version
   ([#184](https://github.com/basis-no/integration-platform-adapter-camel-quarkus/issues/184)).

@@ -25,19 +25,19 @@ Start from 0.3.6; the 0.3.x notes in the changelog apply to earlier versions.
   no replacement yet; a durable resequencer is planned (#36). See
   [Holding Records in Memory](message-lifecycle.md#holding-records-in-memory).
 - **Move the application to Quarkus 3.40.** This branch builds and tests
-  against Quarkus 3.40.1.2, the 3.40 LTS line (Camel 4.22.1, Camel Quarkus
-  3.40.0); 0.3.x is built against Quarkus 3.32.2 (Camel 4.18.0). Set the
+  against Quarkus 3.40.2, the 3.40 LTS line (Camel 4.22.2, Camel Quarkus
+  3.40.1); 0.3.x is built against Quarkus 3.32.2 (Camel 4.18.0). Set the
   application's `quarkus.platform.version` to the same version, for the
   platform BOMs and the Quarkus Maven plugin. Then check:
   - **Kafka header names.** camel-kafka's exchange headers are named
-    `CamelKafka*` instead of `kafka.*` (since Camel 4.18.3; 4.22.1 uses the
+    `CamelKafka*` instead of `kafka.*` (since Camel 4.18.3; 4.22.2 uses the
     same names). An integration that reads a header by its old literal name,
     such as `kafka.KEY` in a YAML route, must use the new name, such as
     `CamelKafkaKey`. A Java route that uses `KafkaConstants` gets the new
     names when it is compiled.
   - **Version overrides.** Remove an override the platform BOM now manages at
     an equal or newer version. Camel's `http` component needs Apache
-    HttpClient 5.5 or later; Quarkus 3.40.1.2 manages 5.6.4.
+    HttpClient 5.5 or later; Quarkus 3.40.2 manages 5.6.4.
   - **Camel 4.19 to 4.22**, from Camel's upgrade guides, where an
     integration is likely to notice: the Kafka producer's `lingerMs` default is
     5 instead of 0, and the `DefaultPartitioner` and `UniformStickyPartitioner`
