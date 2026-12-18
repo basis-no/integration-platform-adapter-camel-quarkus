@@ -43,12 +43,12 @@
     <project.reporting.outputEncoding>UTF-8</project.reporting.outputEncoding>
     <quarkus.platform.group-id>io.quarkus.platform</quarkus.platform.group-id>
     <quarkus.platform.artifact-id>quarkus-bom</quarkus.platform.artifact-id>
-    <quarkus.platform.version>3.40.1.2</quarkus.platform.version>
+    <quarkus.platform.version>3.40.2</quarkus.platform.version>
     <compiler-plugin.version>3.16.0</compiler-plugin.version>
     <dependency-plugin.version>3.11.0</dependency-plugin.version>
     <upgrade-test.released-version>0.3.6</upgrade-test.released-version>
     <upgrade-test.skip>false</upgrade-test.skip>
-    <surefire-plugin.version>3.6.1</surefire-plugin.version>
+    <surefire-plugin.version>3.7.0</surefire-plugin.version>
     <jandex-plugin.version>3.6.1</jandex-plugin.version>
     <javadoc-plugin.version>3.12.0</javadoc-plugin.version>
     <test.spring.version>7.0.9</test.spring.version>
